@@ -1,0 +1,1127 @@
+{
+  "GIN": {
+    "n_seeds": 10,
+    "test_metrics": {
+      "mse": {
+        "mean": 44.2915,
+        "std": 4.0826
+      },
+      "rmse": {
+        "mean": 6.6491,
+        "std": 0.2998
+      },
+      "mae": {
+        "mean": 4.4736,
+        "std": 0.1772
+      },
+      "mean_error": {
+        "mean": -1.7977,
+        "std": 0.6343
+      },
+      "r2": {
+        "mean": 0.584,
+        "std": 0.0383
+      },
+      "pearson": {
+        "mean": 0.7879,
+        "std": 0.0139
+      },
+      "spearman": {
+        "mean": 0.8383,
+        "std": 0.0147
+      },
+      "kendall": {
+        "mean": 0.6609,
+        "std": 0.0155
+      }
+    },
+    "stereo_metrics": {
+      "ordering_acc": {
+        "mean": 0.6655,
+        "std": 0.0352
+      },
+      "delta_pearson": {
+        "mean": 0.1071,
+        "std": 0.1449
+      },
+      "delta_spearman": {
+        "mean": 0.1359,
+        "std": 0.1562
+      },
+      "mean_pred_delta": {
+        "mean": 2.2416,
+        "std": 0.3758
+      },
+      "n_correct": {
+        "mean": 360.7,
+        "std": 19.0616
+      }
+    },
+    "stereo_trainval_metrics": {
+      "tv_ordering_acc": {
+        "mean": 0.7421,
+        "std": 0.0185
+      },
+      "tv_delta_pearson": {
+        "mean": 0.3451,
+        "std": 0.0237
+      },
+      "tv_delta_spearman": {
+        "mean": 0.4617,
+        "std": 0.0186
+      },
+      "tv_mean_pred_delta": {
+        "mean": 1.3316,
+        "std": 0.0561
+      },
+      "tv_n_correct": {
+        "mean": 6188.1,
+        "std": 154.0624
+      }
+    },
+    "tag_pair_metrics": {
+      "tag_delta_pearson": {
+        "mean": 0.4356,
+        "std": 0.0339
+      },
+      "tag_delta_spearman": {
+        "mean": 0.473,
+        "std": 0.037
+      },
+      "tag_delta_rmse": {
+        "mean": 6.1901,
+        "std": 0.2102
+      },
+      "tag_delta_mae": {
+        "mean": 4.0129,
+        "std": 0.1922
+      },
+      "tag_ordering_acc": {
+        "mean": 0.9453,
+        "std": 0.005
+      }
+    },
+    "substitution_pair_metrics": {
+      "sub_delta_pearson": {
+        "mean": 0.4267,
+        "std": 0.0161
+      },
+      "sub_delta_spearman": {
+        "mean": 0.4644,
+        "std": 0.0192
+      },
+      "sub_delta_rmse": {
+        "mean": 7.5373,
+        "std": 0.1336
+      },
+      "sub_delta_mae": {
+        "mean": 5.0531,
+        "std": 0.1142
+      },
+      "sub_ordering_acc": {
+        "mean": 0.7223,
+        "std": 0.0133
+      }
+    }
+  },
+  "Pretrained GIN": {
+    "n_seeds": 10,
+    "test_metrics": {
+      "mse": {
+        "mean": 57.5185,
+        "std": 2.8588
+      },
+      "rmse": {
+        "mean": 7.582,
+        "std": 0.1889
+      },
+      "mae": {
+        "mean": 5.2342,
+        "std": 0.1501
+      },
+      "mean_error": {
+        "mean": -2.6191,
+        "std": 0.2356
+      },
+      "r2": {
+        "mean": 0.4598,
+        "std": 0.0268
+      },
+      "pearson": {
+        "mean": 0.725,
+        "std": 0.0152
+      },
+      "spearman": {
+        "mean": 0.778,
+        "std": 0.0158
+      },
+      "kendall": {
+        "mean": 0.5912,
+        "std": 0.0156
+      }
+    },
+    "stereo_metrics": {
+      "ordering_acc": {
+        "mean": 0.6461,
+        "std": 0.0133
+      },
+      "delta_pearson": {
+        "mean": 0.0871,
+        "std": 0.0407
+      },
+      "delta_spearman": {
+        "mean": 0.1337,
+        "std": 0.0611
+      },
+      "mean_pred_delta": {
+        "mean": 1.7626,
+        "std": 0.2727
+      },
+      "n_correct": {
+        "mean": 350.2,
+        "std": 7.2234
+      }
+    },
+    "stereo_trainval_metrics": {
+      "tv_ordering_acc": {
+        "mean": 0.734,
+        "std": 0.0089
+      },
+      "tv_delta_pearson": {
+        "mean": 0.3734,
+        "std": 0.0133
+      },
+      "tv_delta_spearman": {
+        "mean": 0.4724,
+        "std": 0.0077
+      },
+      "tv_mean_pred_delta": {
+        "mean": 1.6485,
+        "std": 0.1037
+      },
+      "tv_n_correct": {
+        "mean": 6121.0,
+        "std": 74.5207
+      }
+    },
+    "tag_pair_metrics": {
+      "tag_delta_pearson": {
+        "mean": 0.4283,
+        "std": 0.0113
+      },
+      "tag_delta_spearman": {
+        "mean": 0.4682,
+        "std": 0.0109
+      },
+      "tag_delta_rmse": {
+        "mean": 6.1973,
+        "std": 0.0682
+      },
+      "tag_delta_mae": {
+        "mean": 4.0409,
+        "std": 0.0741
+      },
+      "tag_ordering_acc": {
+        "mean": 0.9471,
+        "std": 0.0011
+      }
+    },
+    "substitution_pair_metrics": {
+      "sub_delta_pearson": {
+        "mean": 0.445,
+        "std": 0.0075
+      },
+      "sub_delta_spearman": {
+        "mean": 0.4854,
+        "std": 0.0101
+      },
+      "sub_delta_rmse": {
+        "mean": 7.4852,
+        "std": 0.0529
+      },
+      "sub_delta_mae": {
+        "mean": 5.107,
+        "std": 0.0515
+      },
+      "sub_ordering_acc": {
+        "mean": 0.7143,
+        "std": 0.0073
+      }
+    }
+  },
+  "ESM3-small": {
+    "n_seeds": 10,
+    "test_metrics": {
+      "mse": {
+        "mean": 63.965,
+        "std": 8.5354
+      },
+      "rmse": {
+        "mean": 7.9815,
+        "std": 0.5389
+      },
+      "mae": {
+        "mean": 5.6224,
+        "std": 0.4389
+      },
+      "mean_error": {
+        "mean": -3.9963,
+        "std": 1.0706
+      },
+      "r2": {
+        "mean": 0.3992,
+        "std": 0.0802
+      },
+      "pearson": {
+        "mean": 0.7873,
+        "std": 0.0077
+      },
+      "spearman": {
+        "mean": 0.8263,
+        "std": 0.0069
+      },
+      "kendall": {
+        "mean": 0.6381,
+        "std": 0.0094
+      }
+    },
+    "stereo_metrics": {
+      "ordering_acc": {
+        "mean": 0.6004,
+        "std": 0.0399
+      },
+      "delta_pearson": {
+        "mean": 0.061,
+        "std": 0.0696
+      },
+      "delta_spearman": {
+        "mean": 0.0635,
+        "std": 0.0837
+      },
+      "mean_pred_delta": {
+        "mean": 0.3307,
+        "std": 0.2797
+      },
+      "n_correct": {
+        "mean": 325.4,
+        "std": 21.6292
+      }
+    },
+    "stereo_trainval_metrics": {
+      "tv_ordering_acc": {
+        "mean": 0.5949,
+        "std": 0.039
+      },
+      "tv_delta_pearson": {
+        "mean": 0.0559,
+        "std": 0.0377
+      },
+      "tv_delta_spearman": {
+        "mean": 0.1343,
+        "std": 0.0661
+      },
+      "tv_mean_pred_delta": {
+        "mean": 0.2278,
+        "std": 0.2128
+      },
+      "tv_n_correct": {
+        "mean": 4961.0,
+        "std": 325.3415
+      }
+    },
+    "tag_pair_metrics": {
+      "tag_delta_pearson": {
+        "mean": 0.4253,
+        "std": 0.0189
+      },
+      "tag_delta_spearman": {
+        "mean": 0.4805,
+        "std": 0.0181
+      },
+      "tag_delta_rmse": {
+        "mean": 6.4717,
+        "std": 0.2493
+      },
+      "tag_delta_mae": {
+        "mean": 4.5077,
+        "std": 0.3006
+      },
+      "tag_ordering_acc": {
+        "mean": 0.949,
+        "std": 0.0041
+      }
+    },
+    "substitution_pair_metrics": {
+      "sub_delta_pearson": {
+        "mean": 0.4351,
+        "std": 0.0115
+      },
+      "sub_delta_spearman": {
+        "mean": 0.4745,
+        "std": 0.0129
+      },
+      "sub_delta_rmse": {
+        "mean": 7.4776,
+        "std": 0.0535
+      },
+      "sub_delta_mae": {
+        "mean": 5.2241,
+        "std": 0.0745
+      },
+      "sub_ordering_acc": {
+        "mean": 0.7191,
+        "std": 0.0077
+      }
+    }
+  },
+  "ESMC-300M": {
+    "n_seeds": 10,
+    "test_metrics": {
+      "mse": {
+        "mean": 63.2214,
+        "std": 3.6218
+      },
+      "rmse": {
+        "mean": 7.9483,
+        "std": 0.2269
+      },
+      "mae": {
+        "mean": 5.468,
+        "std": 0.1948
+      },
+      "mean_error": {
+        "mean": -4.088,
+        "std": 0.3014
+      },
+      "r2": {
+        "mean": 0.4062,
+        "std": 0.034
+      },
+      "pearson": {
+        "mean": 0.7704,
+        "std": 0.0171
+      },
+      "spearman": {
+        "mean": 0.8279,
+        "std": 0.0174
+      },
+      "kendall": {
+        "mean": 0.6445,
+        "std": 0.0194
+      }
+    },
+    "stereo_metrics": {
+      "ordering_acc": {
+        "mean": 0.6,
+        "std": 0.0262
+      },
+      "delta_pearson": {
+        "mean": 0.0864,
+        "std": 0.0448
+      },
+      "delta_spearman": {
+        "mean": 0.1249,
+        "std": 0.0586
+      },
+      "mean_pred_delta": {
+        "mean": 0.9532,
+        "std": 0.272
+      },
+      "n_correct": {
+        "mean": 325.2,
+        "std": 14.1876
+      }
+    },
+    "stereo_trainval_metrics": {
+      "tv_ordering_acc": {
+        "mean": 0.7074,
+        "std": 0.0067
+      },
+      "tv_delta_pearson": {
+        "mean": 0.3982,
+        "std": 0.0335
+      },
+      "tv_delta_spearman": {
+        "mean": 0.4359,
+        "std": 0.0166
+      },
+      "tv_mean_pred_delta": {
+        "mean": 1.2706,
+        "std": 0.1279
+      },
+      "tv_n_correct": {
+        "mean": 5899.1,
+        "std": 55.9751
+      }
+    },
+    "tag_pair_metrics": {
+      "tag_delta_pearson": {
+        "mean": 0.391,
+        "std": 0.0235
+      },
+      "tag_delta_spearman": {
+        "mean": 0.4405,
+        "std": 0.0254
+      },
+      "tag_delta_rmse": {
+        "mean": 6.4271,
+        "std": 0.1578
+      },
+      "tag_delta_mae": {
+        "mean": 4.3781,
+        "std": 0.1871
+      },
+      "tag_ordering_acc": {
+        "mean": 0.9429,
+        "std": 0.0045
+      }
+    },
+    "substitution_pair_metrics": {
+      "sub_delta_pearson": {
+        "mean": 0.3957,
+        "std": 0.0182
+      },
+      "sub_delta_spearman": {
+        "mean": 0.4539,
+        "std": 0.0169
+      },
+      "sub_delta_rmse": {
+        "mean": 7.5299,
+        "std": 0.0699
+      },
+      "sub_delta_mae": {
+        "mean": 5.2079,
+        "std": 0.074
+      },
+      "sub_ordering_acc": {
+        "mean": 0.7255,
+        "std": 0.0085
+      }
+    }
+  },
+  "ESMC-600M": {
+    "n_seeds": 10,
+    "test_metrics": {
+      "mse": {
+        "mean": 72.302,
+        "std": 3.3597
+      },
+      "rmse": {
+        "mean": 8.501,
+        "std": 0.1978
+      },
+      "mae": {
+        "mean": 6.0231,
+        "std": 0.1977
+      },
+      "mean_error": {
+        "mean": -4.9419,
+        "std": 0.3662
+      },
+      "r2": {
+        "mean": 0.3209,
+        "std": 0.0316
+      },
+      "pearson": {
+        "mean": 0.7621,
+        "std": 0.0115
+      },
+      "spearman": {
+        "mean": 0.8261,
+        "std": 0.0088
+      },
+      "kendall": {
+        "mean": 0.6416,
+        "std": 0.0098
+      }
+    },
+    "stereo_metrics": {
+      "ordering_acc": {
+        "mean": 0.5633,
+        "std": 0.0237
+      },
+      "delta_pearson": {
+        "mean": -0.0289,
+        "std": 0.0414
+      },
+      "delta_spearman": {
+        "mean": -0.0289,
+        "std": 0.038
+      },
+      "mean_pred_delta": {
+        "mean": 1.0937,
+        "std": 0.1258
+      },
+      "n_correct": {
+        "mean": 305.3,
+        "std": 12.85
+      }
+    },
+    "stereo_trainval_metrics": {
+      "tv_ordering_acc": {
+        "mean": 0.7019,
+        "std": 0.0075
+      },
+      "tv_delta_pearson": {
+        "mean": 0.41,
+        "std": 0.0284
+      },
+      "tv_delta_spearman": {
+        "mean": 0.4415,
+        "std": 0.0136
+      },
+      "tv_mean_pred_delta": {
+        "mean": 1.3282,
+        "std": 0.0683
+      },
+      "tv_n_correct": {
+        "mean": 5853.2,
+        "std": 62.4639
+      }
+    },
+    "tag_pair_metrics": {
+      "tag_delta_pearson": {
+        "mean": 0.4104,
+        "std": 0.0213
+      },
+      "tag_delta_spearman": {
+        "mean": 0.4666,
+        "std": 0.018
+      },
+      "tag_delta_rmse": {
+        "mean": 6.6438,
+        "std": 0.1708
+      },
+      "tag_delta_mae": {
+        "mean": 4.6185,
+        "std": 0.2081
+      },
+      "tag_ordering_acc": {
+        "mean": 0.9228,
+        "std": 0.0096
+      }
+    },
+    "substitution_pair_metrics": {
+      "sub_delta_pearson": {
+        "mean": 0.3667,
+        "std": 0.016
+      },
+      "sub_delta_spearman": {
+        "mean": 0.4035,
+        "std": 0.0123
+      },
+      "sub_delta_rmse": {
+        "mean": 7.6722,
+        "std": 0.0606
+      },
+      "sub_delta_mae": {
+        "mean": 5.3412,
+        "std": 0.048
+      },
+      "sub_ordering_acc": {
+        "mean": 0.6874,
+        "std": 0.0039
+      }
+    }
+  },
+  "Transformer": {
+    "n_seeds": 10,
+    "test_metrics": {
+      "mse": {
+        "mean": 51.807,
+        "std": 5.6699
+      },
+      "rmse": {
+        "mean": 7.188,
+        "std": 0.3949
+      },
+      "mae": {
+        "mean": 5.1052,
+        "std": 0.3199
+      },
+      "mean_error": {
+        "mean": -1.6173,
+        "std": 0.9013
+      },
+      "r2": {
+        "mean": 0.5134,
+        "std": 0.0533
+      },
+      "pearson": {
+        "mean": 0.7424,
+        "std": 0.0333
+      },
+      "spearman": {
+        "mean": 0.7941,
+        "std": 0.0281
+      },
+      "kendall": {
+        "mean": 0.6055,
+        "std": 0.0307
+      }
+    },
+    "stereo_metrics": {
+      "ordering_acc": {
+        "mean": 0.602,
+        "std": 0.0622
+      },
+      "delta_pearson": {
+        "mean": 0.0995,
+        "std": 0.1059
+      },
+      "delta_spearman": {
+        "mean": 0.0986,
+        "std": 0.127
+      },
+      "mean_pred_delta": {
+        "mean": 1.7145,
+        "std": 1.0687
+      },
+      "n_correct": {
+        "mean": 326.3,
+        "std": 33.7278
+      }
+    },
+    "stereo_trainval_metrics": {
+      "tv_ordering_acc": {
+        "mean": 0.7852,
+        "std": 0.0108
+      },
+      "tv_delta_pearson": {
+        "mean": 0.4644,
+        "std": 0.0619
+      },
+      "tv_delta_spearman": {
+        "mean": 0.5482,
+        "std": 0.0232
+      },
+      "tv_mean_pred_delta": {
+        "mean": 1.3947,
+        "std": 0.1019
+      },
+      "tv_n_correct": {
+        "mean": 6547.5,
+        "std": 89.8248
+      }
+    },
+    "tag_pair_metrics": {
+      "tag_delta_pearson": {
+        "mean": 0.3202,
+        "std": 0.0477
+      },
+      "tag_delta_spearman": {
+        "mean": 0.3657,
+        "std": 0.0646
+      },
+      "tag_delta_rmse": {
+        "mean": 7.3294,
+        "std": 0.5134
+      },
+      "tag_delta_mae": {
+        "mean": 5.2898,
+        "std": 0.4932
+      },
+      "tag_ordering_acc": {
+        "mean": 0.927,
+        "std": 0.0139
+      }
+    },
+    "substitution_pair_metrics": {
+      "sub_delta_pearson": {
+        "mean": 0.3904,
+        "std": 0.0266
+      },
+      "sub_delta_spearman": {
+        "mean": 0.4452,
+        "std": 0.0323
+      },
+      "sub_delta_rmse": {
+        "mean": 7.6361,
+        "std": 0.1034
+      },
+      "sub_delta_mae": {
+        "mean": 5.3246,
+        "std": 0.1299
+      },
+      "sub_ordering_acc": {
+        "mean": 0.7149,
+        "std": 0.0153
+      }
+    }
+  },
+  "DeepLC": {
+    "n_seeds": 10,
+    "test_metrics": {
+      "mse": {
+        "mean": 44.8413,
+        "std": 3.5066
+      },
+      "rmse": {
+        "mean": 6.6917,
+        "std": 0.2627
+      },
+      "mae": {
+        "mean": 4.6437,
+        "std": 0.214
+      },
+      "mean_error": {
+        "mean": -2.4771,
+        "std": 0.5916
+      },
+      "r2": {
+        "mean": 0.5789,
+        "std": 0.0329
+      },
+      "pearson": {
+        "mean": 0.8036,
+        "std": 0.0133
+      },
+      "spearman": {
+        "mean": 0.8494,
+        "std": 0.008
+      },
+      "kendall": {
+        "mean": 0.6713,
+        "std": 0.0105
+      }
+    },
+    "stereo_metrics": {
+      "ordering_acc": {
+        "mean": 0.6236,
+        "std": 0.0831
+      },
+      "delta_pearson": {
+        "mean": 0.0087,
+        "std": 0.107
+      },
+      "delta_spearman": {
+        "mean": 0.0265,
+        "std": 0.1278
+      },
+      "mean_pred_delta": {
+        "mean": 1.8196,
+        "std": 0.6397
+      },
+      "n_correct": {
+        "mean": 338.0,
+        "std": 45.016
+      }
+    },
+    "stereo_trainval_metrics": {
+      "tv_ordering_acc": {
+        "mean": 0.7821,
+        "std": 0.0209
+      },
+      "tv_delta_pearson": {
+        "mean": 0.3809,
+        "std": 0.0181
+      },
+      "tv_delta_spearman": {
+        "mean": 0.5133,
+        "std": 0.0197
+      },
+      "tv_mean_pred_delta": {
+        "mean": 1.3661,
+        "std": 0.0498
+      },
+      "tv_n_correct": {
+        "mean": 6521.9,
+        "std": 173.87
+      }
+    },
+    "tag_pair_metrics": {
+      "tag_delta_pearson": {
+        "mean": 0.2666,
+        "std": 0.1024
+      },
+      "tag_delta_spearman": {
+        "mean": 0.2653,
+        "std": 0.1222
+      },
+      "tag_delta_rmse": {
+        "mean": 6.6319,
+        "std": 0.4116
+      },
+      "tag_delta_mae": {
+        "mean": 4.6316,
+        "std": 0.3236
+      },
+      "tag_ordering_acc": {
+        "mean": 0.9314,
+        "std": 0.0144
+      }
+    },
+    "substitution_pair_metrics": {
+      "sub_delta_pearson": {
+        "mean": 0.4178,
+        "std": 0.0175
+      },
+      "sub_delta_spearman": {
+        "mean": 0.4681,
+        "std": 0.0124
+      },
+      "sub_delta_rmse": {
+        "mean": 7.4527,
+        "std": 0.0685
+      },
+      "sub_delta_mae": {
+        "mean": 5.093,
+        "std": 0.0777
+      },
+      "sub_ordering_acc": {
+        "mean": 0.7415,
+        "std": 0.0075
+      }
+    }
+  },
+  "DeepRT-CapsNet": {
+    "n_seeds": 10,
+    "test_metrics": {
+      "mse": {
+        "mean": 51.0455,
+        "std": 4.0063
+      },
+      "rmse": {
+        "mean": 7.1396,
+        "std": 0.2833
+      },
+      "mae": {
+        "mean": 5.1026,
+        "std": 0.2069
+      },
+      "mean_error": {
+        "mean": -2.0278,
+        "std": 0.8069
+      },
+      "r2": {
+        "mean": 0.5206,
+        "std": 0.0376
+      },
+      "pearson": {
+        "mean": 0.7666,
+        "std": 0.0221
+      },
+      "spearman": {
+        "mean": 0.8035,
+        "std": 0.0205
+      },
+      "kendall": {
+        "mean": 0.6132,
+        "std": 0.0227
+      }
+    },
+    "stereo_metrics": {
+      "ordering_acc": {
+        "mean": 0.4338,
+        "std": 0.0634
+      },
+      "delta_pearson": {
+        "mean": -0.0707,
+        "std": 0.065
+      },
+      "delta_spearman": {
+        "mean": -0.0684,
+        "std": 0.0525
+      },
+      "mean_pred_delta": {
+        "mean": -0.0541,
+        "std": 0.5345
+      },
+      "n_correct": {
+        "mean": 235.1,
+        "std": 34.3526
+      }
+    },
+    "stereo_trainval_metrics": {
+      "tv_ordering_acc": {
+        "mean": 0.7988,
+        "std": 0.0065
+      },
+      "tv_delta_pearson": {
+        "mean": 0.5107,
+        "std": 0.0446
+      },
+      "tv_delta_spearman": {
+        "mean": 0.5848,
+        "std": 0.0172
+      },
+      "tv_mean_pred_delta": {
+        "mean": 1.3855,
+        "std": 0.1328
+      },
+      "tv_n_correct": {
+        "mean": 6661.3,
+        "std": 54.2608
+      }
+    },
+    "tag_pair_metrics": {
+      "tag_delta_pearson": {
+        "mean": 0.3173,
+        "std": 0.0495
+      },
+      "tag_delta_spearman": {
+        "mean": 0.3231,
+        "std": 0.0733
+      },
+      "tag_delta_rmse": {
+        "mean": 7.2281,
+        "std": 0.3981
+      },
+      "tag_delta_mae": {
+        "mean": 5.4559,
+        "std": 0.437
+      },
+      "tag_ordering_acc": {
+        "mean": 0.9131,
+        "std": 0.0142
+      }
+    },
+    "substitution_pair_metrics": {
+      "sub_delta_pearson": {
+        "mean": 0.4286,
+        "std": 0.0151
+      },
+      "sub_delta_spearman": {
+        "mean": 0.4714,
+        "std": 0.0203
+      },
+      "sub_delta_rmse": {
+        "mean": 7.4953,
+        "std": 0.0913
+      },
+      "sub_delta_mae": {
+        "mean": 5.1988,
+        "std": 0.1186
+      },
+      "sub_ordering_acc": {
+        "mean": 0.7258,
+        "std": 0.0176
+      }
+    }
+  },
+  "Morgan FP MLP": {
+    "n_seeds": 10,
+    "test_metrics": {
+      "mse": {
+        "mean": 88.0799,
+        "std": 3.3897
+      },
+      "rmse": {
+        "mean": 9.3835,
+        "std": 0.1808
+      },
+      "mae": {
+        "mean": 6.8655,
+        "std": 0.1545
+      },
+      "mean_error": {
+        "mean": -1.745,
+        "std": 0.4086
+      },
+      "r2": {
+        "mean": 0.1728,
+        "std": 0.0318
+      },
+      "pearson": {
+        "mean": 0.5063,
+        "std": 0.0214
+      },
+      "spearman": {
+        "mean": 0.5337,
+        "std": 0.0259
+      },
+      "kendall": {
+        "mean": 0.3769,
+        "std": 0.0187
+      }
+    },
+    "stereo_metrics": {
+      "ordering_acc": {
+        "mean": 0.6186,
+        "std": 0.023
+      },
+      "delta_pearson": {
+        "mean": -0.0383,
+        "std": 0.0503
+      },
+      "delta_spearman": {
+        "mean": -0.0277,
+        "std": 0.0424
+      },
+      "mean_pred_delta": {
+        "mean": 1.1781,
+        "std": 0.2917
+      },
+      "n_correct": {
+        "mean": 335.3,
+        "std": 12.4637
+      }
+    },
+    "stereo_trainval_metrics": {
+      "tv_ordering_acc": {
+        "mean": 0.7102,
+        "std": 0.0049
+      },
+      "tv_delta_pearson": {
+        "mean": 0.3464,
+        "std": 0.0092
+      },
+      "tv_delta_spearman": {
+        "mean": 0.4095,
+        "std": 0.009
+      },
+      "tv_mean_pred_delta": {
+        "mean": 1.5156,
+        "std": 0.1346
+      },
+      "tv_n_correct": {
+        "mean": 5922.3,
+        "std": 41.1638
+      }
+    },
+    "tag_pair_metrics": {
+      "tag_delta_pearson": {
+        "mean": 0.3199,
+        "std": 0.025
+      },
+      "tag_delta_spearman": {
+        "mean": 0.3521,
+        "std": 0.0252
+      },
+      "tag_delta_rmse": {
+        "mean": 7.6792,
+        "std": 0.1864
+      },
+      "tag_delta_mae": {
+        "mean": 5.6087,
+        "std": 0.1881
+      },
+      "tag_ordering_acc": {
+        "mean": 0.8176,
+        "std": 0.0133
+      }
+    },
+    "substitution_pair_metrics": {
+      "sub_delta_pearson": {
+        "mean": 0.3084,
+        "std": 0.0161
+      },
+      "sub_delta_spearman": {
+        "mean": 0.3342,
+        "std": 0.0236
+      },
+      "sub_delta_rmse": {
+        "mean": 8.6191,
+        "std": 0.1363
+      },
+      "sub_delta_mae": {
+        "mean": 6.3422,
+        "std": 0.1115
+      },
+      "sub_ordering_acc": {
+        "mean": 0.6311,
+        "std": 0.0121
+      }
+    }
+  }
+}
